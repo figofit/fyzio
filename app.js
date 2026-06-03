@@ -11,3 +11,15 @@ if (navToggle) {
     });
   });
 }
+
+const demoForm = document.querySelector('.form');
+if (demoForm) {
+  demoForm.addEventListener('submit', (event) => {
+    event.preventDefault();
+    demoForm.classList.add('is-sent');
+    const note = demoForm.querySelector('.form-note');
+    if (note) {
+      note.textContent = 'Díky! V ostré verzi formulář napojíme na e-mail nebo CRM.';
+    }
+  });
+}
